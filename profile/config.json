@@ -1,0 +1,115 @@
+{
+  "username": "prashaanttt-spec",
+  "name": "PRASHANT",
+  "role": "Aspiring Cloud & Full Stack Developer building AI-powered applications and exploring cloud technologies.",
+  "location": "BILASPUR, INDIA",
+  "credit": "Made by Prashant Singh Mandal",
+
+  "photo": {
+    "file": "profile/assets/photo.jpg",
+    "mask": "profile/assets/face-mask.png",
+    "crop": { "left": 180, "top": 581, "size": 250 },
+    "head": { "cx": 0.49, "cy": 0.5, "rx": 0.41, "ry": 0.47 }
+  },
+
+  "periods": {
+    "header": 13,
+    "about": 11,
+    "stack": 12,
+    "stats": 11,
+    "languages": 12,
+    "streak": 13,
+    "projects-heading": 10,
+    "project": 12,
+    "link": 10,
+    "footer": 14
+  },
+
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "ramp": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "ramp": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  },
+
+  "about": [
+    { "message": "Building practical projects and exploring Cloud Computing as a first-year CSE student.", "date": "auto" },
+    { "message": "Learning Node.js, backend development, Cloud Computing fundamentals and modern web technologies.", "date": "2026" },
+    { "message": "Built VoxForm, AccessiPilot AI and Student Course Registration System.", "date": "2026" },
+    { "message": "Started my coding journey in 2026, exploring programming and software development.", "date": "2026" }
+  ],
+
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "React", "icon": "react" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express.js", "icon": "express" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Gemini API", "icon": "googlegemini" },
+    { "name": "Netlify Functions", "icon": "netlify" },
+    { "name": "Web Speech API", "icon": "line:mic" },
+    { "name": "Vitest", "icon": "vitest" },
+    { "name": "REST APIs", "icon": "line:api" }
+  ],
+
+  "projects": [
+    {
+      "name": "Student Course Registration System",
+      "url": "https://github.com/prashaanttt-spec/76_Student-Course-Registration-System_RU-26-00443_1N_Prashant-Singh-Mandal",
+      "description": "A Python-based course registration system featuring OOP, CRUD operations, dictionaries and file handling.",
+      "language": "Python",
+      "tags": ["OOP", "CRUD", "File Handling"]
+    },
+    {
+      "name": "AccessiPilot AI",
+      "url": "https://github.com/prashaanttt-spec/accessipilot-ai",
+      "description": "An AI-powered WCAG accessibility auditor with visual simulations and automated code remediation.",
+      "language": "JavaScript",
+      "tags": ["AI", "React", "Accessibility"]
+    },
+    {
+      "name": "VoxForm",
+      "url": "https://github.com/prashaanttt-spec/voxform",
+      "description": "A voice-first accessible form filler supporting Hindi and English speech with AI-powered field extraction.",
+      "language": "JavaScript",
+      "tags": ["AI", "Voice Technology", "Accessibility"]
+    },
+    {
+      "name": "Personal Developer Portfolio",
+      "url": "https://github.com/prashaanttt-spec/prashant-porfolio",
+      "description": "A cinematic personal portfolio showcasing my projects, technical skills and developer journey.",
+      "language": "JavaScript",
+      "tags": ["Portfolio", "Web Development", "UI/UX"]
+    }
+  ],
+
+  "languageColors": {
+    "Python": "#3572A5",
+    "JavaScript": "#F1E05A",
+    "HTML": "#E34C26",
+    "CSS": "#663399"
+  },
+
+  "links": [
+    { "label": "GitHub", "handle": "@prashaanttt-spec", "url": "https://github.com/prashaanttt-spec", "icon": "github" },
+    { "label": "LinkedIn", "handle": "Prashant Singh Mandal", "url": "https://www.linkedin.com/in/prashant-singh-mandal-14bb4342b/", "icon": "line:linkedin" },
+    { "label": "Instagram", "handle": "@prashaanttt._", "url": "https://www.instagram.com/prashaanttt._/", "icon": "instagram" },
+    { "label": "Email", "handle": "prashaanttt@gmail.com", "url": "mailto:prashaanttt@gmail.com", "icon": "line:mail" }
+  ]
+}
