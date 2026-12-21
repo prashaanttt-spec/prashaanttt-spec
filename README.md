@@ -28,14 +28,14 @@
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
-  <img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size: JavaScript 50.1%, TypeScript 39.9%, CSS 5.1%, HTML 3.2%, Python 1.6%">
+  <img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size: JavaScript 48.7%, TypeScript 38.4%, CSS 5.8%, HTML 5.5%, Python 1.5%">
 </picture>
 </p>
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
-  <img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph for the last year: 24 contributions, current streak 1 days, longest streak 3 days">
+  <img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph for the last year: 27 contributions, current streak 1 days, longest streak 3 days">
 </picture>
 </p>
 
